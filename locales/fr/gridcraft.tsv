@@ -146,8 +146,8 @@ Paste Special	Add	Additionner
 	Chart data range:	Plage de données du graphique :
 	Check Accessibility	Vérifier l'accessibilité
 	Check Cell	Cellule de contrôle
-	Choose a PNG or JPEG no larger than 16 MB.	Choisissez une image PNG ou JPEG de 16 Mo maximum.
-	Choose fields to add to report:	Choisissez les champs à ajouter au rapport :
+	Choose a PNG or JPEG no larger than 16 MB.	Choisir une image PNG ou JPEG de 16 Mo maximum.
+	Choose fields to add to report:	Choisir les champs à ajouter au rapport :
 	Clear Filter	Effacer le filtre
 	Clustered Bar	Barres groupées
 	Column Width	Largeur de colonne
@@ -206,7 +206,7 @@ Text to Columns	Comma	Virgule
 	Double	Double
 	Double Accounting	Double comptable
 	Doughnut	Anneau
-	Drag to fill cells. Drag from inside a cell to select a range.	Faites glisser pour remplir les cellules. Faites glisser depuis l'intérieur d'une cellule pour sélectionner une plage.
+	Drag to fill cells. Drag from inside a cell to select a range.	Faire glisser pour remplir les cellules. Faire glisser depuis l'intérieur d'une cellule pour sélectionner une plage.
 	Duplicate Values…	Valeurs en double…
 	Edit Name	Modifier le nom
 	Edit chart title	Modifier le titre du graphique
@@ -371,12 +371,12 @@ Format Cells	Fill	Remplissage
 	No Fill	Aucun remplissage
 	No names defined	Aucun nom défini
 	No picture selected	Aucune image sélectionnée
-	No printers found. Configure a system printer or export a PDF.	Aucune imprimante trouvée. Configurez une imprimante système ou exportez un PDF.
+	No printers found. Configure a system printer or export a PDF.	Aucune imprimante trouvée. Configurer une imprimante système ou exporter un PDF.
 	No ranges yet.	Aucune plage pour le moment.
 Borders	None	Aucune
 	Legend	Légende
 Legend	None	Aucune
-	Select a chart to format it.	Sélectionnez un graphique pour le mettre en forme.
+	Select a chart to format it.	Sélectionner un graphique pour le mettre en forme.
 	The chart no longer exists.	Le graphique n'existe plus.
 	Chart Type	Type de graphique
 	Elements	Éléments
@@ -470,8 +470,8 @@ Report Layout	Outline	En plan
 	Select Data	Sélectionner les données
 	Select Data Source	Sélectionner la source de données
 	Select Data…	Sélectionner les données…
-	Select a Solving Method:	Sélectionnez une méthode de résolution :
-	Select a chart first.	Sélectionnez d'abord un graphique.
+	Select a Solving Method:	Sélectionner une méthode de résolution :
+	Select a chart first.	Sélectionner d'abord un graphique.
 	Select and move ink and shapes	Sélectionner et déplacer l'encre et les formes
 	Semicolon	Point-virgule
 	Series	Série
@@ -532,7 +532,7 @@ Tab	Insert	Insertion
 	Text length	Longueur du texte
 	Text that Contains…	Texte qui contient…
 	Text to Columns	Convertir le texte en colonnes
-	The output range already holds data. Replace it with the report?	La plage de sortie contient déjà des données. Voulez-vous les remplacer par le rapport ?
+	The output range already holds data. Replace it with the report?	La plage de sortie contient déjà des données. Les remplacer par le rapport ?
 	The spelling check is complete for the entire sheet.	La vérification orthographique de toute la feuille est terminée.
 	Theme Colors	Couleurs du thème
 	Themed Cell Styles	Styles de cellules du thème
@@ -560,8 +560,8 @@ Tab	Insert	Insertion
 	Treat consecutive delimiters as one	Traiter les séparateurs consécutifs comme un seul
 	Treemap	Carte proportionnelle
 	Type (custom format code):	Type (code de format personnalisé) :
-	Type a command, e.g. freeze, chart, bold…	Saisissez une commande, p. ex. figer, graphique, gras…
-	Type to filter…	Saisissez du texte pour filtrer…
+	Type a command, e.g. freeze, chart, bold…	Saisir une commande, p. ex. figer, graphique, gras…
+	Type to filter…	Saisir du texte pour filtrer…
 	Undo list	Liste des annulations
 	Unhide	Afficher
 	Unhide Sheet…	Afficher une feuille…
@@ -570,7 +570,7 @@ Tab	Insert	Insertion
 	Unprotect Sheet	Ôter la protection de la feuille
 	Unprotect Workbook	Ôter la protection du classeur
 	Use AutoFilter	Utiliser le filtre automatique
-	Use a field's menu to move it between areas:	Utilisez le menu d'un champ pour le déplacer d'une zone à l'autre :
+	Use a field's menu to move it between areas:	Utiliser le menu d'un champ pour le déplacer d'une zone à l'autre :
 	Use function	Utiliser la fonction
 	Value Of:	Valeur de :
 	Values	Valeurs
@@ -626,7 +626,7 @@ Tab	Insert	Insertion
 	Can't Undo	Impossible d'annuler
 	GridCraft is fully drivable by agents. Every menu item, button and gesture is a command:	GridCraft est entièrement pilotable par des agents. Chaque élément de menu, bouton et geste est une commande :
 	Macros preserved (not executed)	Macros conservées (non exécutées)
-	No comments on this sheet yet. Select a cell and choose New Comment.	Aucun commentaire sur cette feuille pour le moment. Sélectionnez une cellule et choisissez « Nouveau commentaire ».
+	No comments on this sheet yet. Select a cell and choose New Comment.	Aucun commentaire sur cette feuille pour le moment. Sélectionner une cellule et choisir « Nouveau commentaire ».
 	No contributor data was built into this copy.	Aucune donnée sur les contributeurs n'a été intégrée à cette copie.
 	No macros in this workbook	Aucune macro dans ce classeur
 	No model credits were built into this copy.	Aucune mention des modèles n'a été intégrée à cette copie.
